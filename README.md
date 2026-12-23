@@ -6,9 +6,15 @@ Detects objects from a webcam in real time and shows their names, using YOLOE (p
 ```bash
 pip install -r requirements.txt
 ```
-
 ## Usage
+Desktop app:
+```bash
+python gui.pyw
+```
+Click **Start Camera** to begin and **Stop** to end.
+
+Without the GUI:
 ```bash
 python main.py
 ```
-The model is downloaded automatically on the first run. Press `Ctrl+C` in the terminal to stop.
+The model is downloaded automatically on the first run.
